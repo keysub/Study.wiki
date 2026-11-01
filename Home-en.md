@@ -1,14 +1,12 @@
-## 📄 License & Copyright
+## 📄 Copyright and Attribution
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+The Study Room materials were written and edited by keysub with AI assistance.
 
-All source code and creative works included in this project and its Wiki are provided under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** license. If you quote or redistribute this content, you must clearly provide attribution as follows:
+- **Author/editor**: keysub
+- **Study Room**: [https://keysub.duckdns.org/](https://keysub.duckdns.org/)
+- **Attribution when quoting**: "Source: keysub (https://keysub.duckdns.org/)"
 
-- **Author**: keysub
-- **Original source**: [https://github.com/keysub/Study](https://github.com/keysub/Study)
-- **Attribution format**: "Source: keysub ([https://github.com/keysub/Study](https://github.com/keysub/Study))"
-
-> **Note:** You are free to share and adapt this work under the license, but attribution to the original author is required.
+Please provide attribution when quoting. Attribution does not grant permission to redistribute. Third-party materials remain subject to their rights holders' terms; obtain any required redistribution permission from the relevant rights holders.
 
 [🇰🇷 한국어](Home) | [🇯🇵 日本語](Home-ja) | [🇺🇸 English](Home-en)
 

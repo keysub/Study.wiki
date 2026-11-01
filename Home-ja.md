@@ -1,14 +1,12 @@
-## 📄 ライセンスと著作権
+## 📄 著作権と出典の表示
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+Study Roomの資料は、keysubがAIを活用して作成・編集しています。
 
-本プロジェクトのソースコードおよびWikiに含まれるすべての著作物は、**クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）**ライセンスの下で提供されます。内容を引用または再配布する場合は、以下のとおり出典を明記してください。
+- **作成・編集**: keysub
+- **Study Room**: [https://keysub.duckdns.org/](https://keysub.duckdns.org/)
+- **引用時の出典表記**: 「出典: keysub (https://keysub.duckdns.org/)」
 
-- **作成者**: keysub
-- **原本URL**: [https://github.com/keysub/Study](https://github.com/keysub/Study)
-- **出典の表記例**: 「出典: keysub ([https://github.com/keysub/Study](https://github.com/keysub/Study))」
-
-> **注記:** 本ライセンスに基づき自由に共有・改変できますが、原著作者の表示は必須です。
+引用する場合は出典を表示してください。出典表示は再配布の許可を意味しません。外部資料は各権利者の利用条件に従い、再配布に必要な許可は該当する権利者に別途確認してください。
 
 [🇰🇷 한국어](Home) | [🇯🇵 日本語](Home-ja) | [🇺🇸 English](Home-en)
 

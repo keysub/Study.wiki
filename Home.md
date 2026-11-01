@@ -1,14 +1,12 @@
-## 📄 License & Copyright
+## 📄 저작권 및 출처 안내
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+공부방 자료는 keysub가 AI를 활용해 작성·편집했습니다.
 
-본 프로젝트의 소스 코드와 Wiki에 포함된 모든 저작물은 **저작자 표시(CC BY 4.0)** 라이선스 하에 제공됩니다. 본 내용을 인용하거나 재배포할 경우, 아래와 같이 출처를 반드시 명시해야 합니다.
+- **작성·편집**: keysub
+- **원본 주소**: [https://keysub.duckdns.org/](https://keysub.duckdns.org/)
+- **인용 시 출처**: "출처: keysub (https://keysub.duckdns.org/)"
 
-- **작성자**: keysub
-- **원본 주소**: [https://github.com/keysub/Study](https://github.com/keysub/Study)
-- **참조 방법**: "출처: keysub ([https://github.com/keysub/Study](https://github.com/keysub/Study))"
-
-> **참고:** 위 라이선스에 따라 자유롭게 공유 및 수정할 수 있으나, 원저작자를 밝히는 것은 필수 의무 사항입니다.
+인용할 때는 출처를 표시해 주세요. 출처 표시는 재배포 허락을 의미하지 않습니다. 외부 자료는 각 권리자의 이용 조건을 따르며, 재배포에 필요한 허락은 해당 권리자에게 별도로 확인해 주세요.
 
 [🇰🇷 한국어](Home) | [🇯🇵 日本語](Home-ja) | [🇺🇸 English](Home-en)
 
