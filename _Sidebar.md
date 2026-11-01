@@ -5,6 +5,7 @@
 
 <a id="ko-menu"></a>
 ### 🇰🇷 한국어 목차
+* [🏠 Home](Home)
 
 <details>
 <summary><b>🚀 기본 가이드 (접기/펼치기)</b></summary>
@@ -34,6 +35,7 @@
 
 <a id="ja-menu"></a>
 ### 🇯🇵 日本語目次
+* [🏠 ホーム](Home-ja)
 
 <details>
 <summary><b>🚀 基本ガイド（折りたたみ/展開）</b></summary>
@@ -63,6 +65,7 @@
 
 <a id="en-menu"></a>
 ### 🇺🇸 English Contents
+* [🏠 Home](Home-en)
 
 <details>
 <summary><b>🚀 Basic Guides (Collapse/Expand)</b></summary>
